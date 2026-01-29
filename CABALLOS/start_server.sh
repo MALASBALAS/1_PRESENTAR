@@ -1,0 +1,1 @@
+/usr/bin/env /home/debian/.sdkman/candidates/java/11.0.22-tem/bin/java @/tmp/cp_dojfve5ndnpiioicve7ptpuvy.argfile es.etgp.psp.balas.Server
